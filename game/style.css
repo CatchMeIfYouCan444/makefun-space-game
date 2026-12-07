@@ -1,0 +1,31 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04070f;
+  color: #cfe0ff;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+.wrap {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+canvas {
+  width: min(1280px, 96vw);
+  height: auto;
+  border: 1px solid rgba(120, 170, 255, 0.35);
+  border-radius: 8px;
+  box-shadow: 0 12px 60px rgba(0, 0, 0, 0.6);
+  background: #04070f;
+}
+.hint {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.75;
+  text-align: center;
+}
